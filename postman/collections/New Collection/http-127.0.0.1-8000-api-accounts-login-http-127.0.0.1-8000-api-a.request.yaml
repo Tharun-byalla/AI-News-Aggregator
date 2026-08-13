@@ -1,0 +1,23 @@
+$kind: http-request
+name: |-
+  http://127.0.0.1:8000/api/accounts/login/
+  http://127.0.0.1:8000/api/accounts/login/
+description: ""
+url: |-
+  http://127.0.0.1:8000/api/accounts/login/
+  http://127.0.0.1:8000/api/accounts/login/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\": \"tharun\",\r
+
+    \    \"password\": \"Password@123\"\r
+
+    }\r
+
+    \r\n"
+auth:
+  type: bearer
+order: 1784186691006

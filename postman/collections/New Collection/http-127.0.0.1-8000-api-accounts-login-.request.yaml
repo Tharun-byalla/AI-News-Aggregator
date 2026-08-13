@@ -1,0 +1,9 @@
+$kind: http-request
+name: http://127.0.0.1:8000/api/accounts/login/
+description: ""
+url: http://127.0.0.1:8000/api/accounts/login/
+method: POST
+body:
+  type: json
+  content: ""
+order: 3761730149679103

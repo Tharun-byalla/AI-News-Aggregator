@@ -1,0 +1,14 @@
+$kind: http-request
+name: Login
+method: POST
+url: '{{base_url}}/api/accounts/login/'
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "username": "{{username}}",
+      "password": "{{password}}"
+    }
